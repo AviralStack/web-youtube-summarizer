@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+python-dotenv
+validators
+youtube-transcript-api
+streamlit
+unstructured

@@ -1,0 +1,24 @@
+[project]
+name = "url-summrization"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "langchain>=1.3.9",
+    "langchain-anthropic>=1.4.6",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.2.5",
+    "langchain-groq>=1.1.3",
+    "langchain-openai>=1.3.2",
+    "pypdf>=6.13.2",
+    "python-dotenv>=1.2.2",
+    "pytube>=15.0.0",
+    "ruff>=0.15.17",
+    "streamlit>=1.58.0",
+    "transformers>=5.12.0",
+    "unstructured>=0.23.1",
+    "validators>=0.35.0",
+    "youtube-transcript-api>=1.2.4",
+]
